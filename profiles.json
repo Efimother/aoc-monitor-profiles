@@ -1,0 +1,571 @@
+﻿{
+    "_help": "Профили удобнее править в окне приложения (клик по иконке в трее). settings — значения настроек по ключам из controls. Горячие клавиши: Ctrl/Alt/Shift + клавиша.",
+    "configVersion": 4,
+    "cycleHotkey": "Ctrl+Alt+0",
+    "profiles": [
+        {
+            "name": "Работа",
+            "hotkey": "Ctrl+Alt+1",
+            "settings": {
+                "dcr": 0,
+                "eco": 0,
+                "hdrMode": 0,
+                "gameMode": 0,
+                "lowBlue": 0,
+                "colorPreset": 5,
+                "brightness": 35,
+                "contrast": 50,
+                "gamma": 0,
+                "red": 50,
+                "green": 50,
+                "blue": 50,
+                "dcbMode": 0,
+                "shadow": 50,
+                "gameColor": 10,
+                "overdrive": 2
+            }
+        },
+        {
+            "name": "Вечер",
+            "hotkey": "Ctrl+Alt+2",
+            "settings": {
+                "dcr": 0,
+                "eco": 0,
+                "hdrMode": 0,
+                "gameMode": 0,
+                "lowBlue": 3,
+                "colorPreset": 5,
+                "brightness": 15,
+                "contrast": 50,
+                "gamma": 0,
+                "red": 50,
+                "green": 50,
+                "blue": 50,
+                "dcbMode": 0,
+                "shadow": 50,
+                "gameColor": 10,
+                "overdrive": 2
+            }
+        },
+        {
+            "name": "Игры",
+            "hotkey": "Ctrl+Alt+3",
+            "settings": {
+                "dcr": 0,
+                "eco": 0,
+                "hdrMode": 0,
+                "gameMode": 0,
+                "lowBlue": 0,
+                "colorPreset": 5,
+                "brightness": 65,
+                "contrast": 50,
+                "gamma": 0,
+                "red": 50,
+                "green": 50,
+                "blue": 50,
+                "dcbMode": 0,
+                "shadow": 50,
+                "gameColor": 10,
+                "overdrive": 2,
+                "lowInputLag": 1
+            }
+        },
+        {
+            "name": "Кино",
+            "hotkey": "Ctrl+Alt+4",
+            "settings": {
+                "dcr": 0,
+                "eco": 0,
+                "hdrMode": 0,
+                "gameMode": 0,
+                "lowBlue": 0,
+                "colorPreset": 5,
+                "brightness": 40,
+                "contrast": 50,
+                "gamma": 0,
+                "red": 50,
+                "green": 50,
+                "blue": 50,
+                "dcbMode": 0,
+                "shadow": 50,
+                "gameColor": 10,
+                "overdrive": 2
+            }
+        }
+    ],
+    "controls": [
+        {
+            "key": "dcr",
+            "name": "DCR",
+            "code": "aoc:0x13",
+            "type": "choice",
+            "group": "Режимы (меняют другие настройки, пишутся первыми)",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Off"
+                },
+                {
+                    "value": 1,
+                    "label": "On"
+                }
+            ]
+        },
+        {
+            "key": "eco",
+            "name": "Eco Mode",
+            "code": "aoc:0x11",
+            "type": "choice",
+            "group": "Режимы (меняют другие настройки, пишутся первыми)",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Standard"
+                },
+                {
+                    "value": 1,
+                    "label": "Text"
+                },
+                {
+                    "value": 2,
+                    "label": "Internet"
+                },
+                {
+                    "value": 3,
+                    "label": "Game"
+                },
+                {
+                    "value": 4,
+                    "label": "Movie"
+                },
+                {
+                    "value": 5,
+                    "label": "Sports"
+                },
+                {
+                    "value": 6,
+                    "label": "Reading"
+                },
+                {
+                    "value": 7,
+                    "label": "Uniformity"
+                }
+            ]
+        },
+        {
+            "key": "hdrMode",
+            "name": "HDR Mode",
+            "code": "aoc:0x52",
+            "type": "choice",
+            "group": "Режимы (меняют другие настройки, пишутся первыми)",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Off"
+                },
+                {
+                    "value": 1,
+                    "label": "HDR Picture"
+                },
+                {
+                    "value": 2,
+                    "label": "HDR Movie"
+                },
+                {
+                    "value": 3,
+                    "label": "HDR Game"
+                }
+            ]
+        },
+        {
+            "key": "gameMode",
+            "name": "Game Mode",
+            "code": "0xDC",
+            "type": "choice",
+            "group": "Режимы (меняют другие настройки, пишутся первыми)",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Off"
+                },
+                {
+                    "value": 11,
+                    "label": "FPS"
+                },
+                {
+                    "value": 12,
+                    "label": "RTS"
+                },
+                {
+                    "value": 13,
+                    "label": "Racing"
+                },
+                {
+                    "value": 14,
+                    "label": "Gamer 1"
+                },
+                {
+                    "value": 15,
+                    "label": "Gamer 2"
+                },
+                {
+                    "value": 16,
+                    "label": "Gamer 3"
+                }
+            ]
+        },
+        {
+            "key": "lowBlue",
+            "name": "LowBlue Mode",
+            "code": "aoc:0x59",
+            "type": "choice",
+            "group": "Режимы (меняют другие настройки, пишутся первыми)",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Off"
+                },
+                {
+                    "value": 1,
+                    "label": "Multimedia"
+                },
+                {
+                    "value": 2,
+                    "label": "Internet"
+                },
+                {
+                    "value": 3,
+                    "label": "Office"
+                },
+                {
+                    "value": 4,
+                    "label": "Reading"
+                }
+            ]
+        },
+        {
+            "key": "colorPreset",
+            "name": "Color Temp.",
+            "code": "0x14",
+            "type": "choice",
+            "group": "Режимы (меняют другие настройки, пишутся первыми)",
+            "choices": [
+                {
+                    "value": 5,
+                    "label": "Warm"
+                },
+                {
+                    "value": 6,
+                    "label": "Normal"
+                },
+                {
+                    "value": 8,
+                    "label": "Cool"
+                },
+                {
+                    "value": 11,
+                    "label": "User"
+                }
+            ]
+        },
+        {
+            "key": "brightness",
+            "name": "Brightness — яркость",
+            "code": "0x10",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Luminance — яркость"
+        },
+        {
+            "key": "contrast",
+            "name": "Contrast — контраст",
+            "code": "0x12",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Luminance — яркость"
+        },
+        {
+            "key": "gamma",
+            "name": "Gamma",
+            "code": "aoc:0x12",
+            "type": "choice",
+            "group": "Luminance — яркость",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Gamma1"
+                },
+                {
+                    "value": 1,
+                    "label": "Gamma2"
+                },
+                {
+                    "value": 2,
+                    "label": "Gamma3"
+                }
+            ]
+        },
+        {
+            "key": "red",
+            "name": "Red",
+            "code": "0x16",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Color Setup — цвет"
+        },
+        {
+            "key": "green",
+            "name": "Green",
+            "code": "0x18",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Color Setup — цвет"
+        },
+        {
+            "key": "blue",
+            "name": "Blue",
+            "code": "0x1A",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Color Setup — цвет"
+        },
+        {
+            "key": "dcbMode",
+            "name": "DCB Mode",
+            "code": "dcb",
+            "type": "choice",
+            "group": "Color Setup — цвет",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Off"
+                },
+                {
+                    "value": 1,
+                    "label": "Full Enhance"
+                },
+                {
+                    "value": 2,
+                    "label": "Nature Skin"
+                },
+                {
+                    "value": 3,
+                    "label": "Sky-blue"
+                },
+                {
+                    "value": 4,
+                    "label": "Green Field"
+                },
+                {
+                    "value": 5,
+                    "label": "AutoDetect"
+                }
+            ]
+        },
+        {
+            "key": "blackRed",
+            "name": "Red — уровень чёрного",
+            "code": "0x6C",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Color Setup — цвет"
+        },
+        {
+            "key": "blackGreen",
+            "name": "Green — уровень чёрного",
+            "code": "0x6E",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Color Setup — цвет"
+        },
+        {
+            "key": "blackBlue",
+            "name": "Blue — уровень чёрного",
+            "code": "0x70",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Color Setup — цвет"
+        },
+        {
+            "key": "shadow",
+            "name": "Shadow Control",
+            "code": "aoc:0x58",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "step": 10,
+            "group": "Game Setting — игра"
+        },
+        {
+            "key": "gameColor",
+            "name": "Game Color",
+            "code": "aoc:0x57",
+            "type": "range",
+            "min": 0,
+            "max": 20,
+            "group": "Game Setting — игра"
+        },
+        {
+            "key": "overdrive",
+            "name": "Overdrive",
+            "code": "aoc:0x51",
+            "type": "choice",
+            "group": "Game Setting — игра",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Off"
+                },
+                {
+                    "value": 1,
+                    "label": "Weak"
+                },
+                {
+                    "value": 2,
+                    "label": "Medium"
+                },
+                {
+                    "value": 3,
+                    "label": "Strong"
+                }
+            ]
+        },
+        {
+            "key": "lowInputLag",
+            "name": "Low Input Lag",
+            "code": "aoc:0x55",
+            "type": "choice",
+            "group": "Game Setting — игра",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Off"
+                },
+                {
+                    "value": 1,
+                    "label": "On"
+                }
+            ]
+        },
+        {
+            "key": "frameCounter",
+            "name": "Frame Counter",
+            "code": "aoc:0x5B",
+            "type": "choice",
+            "group": "Game Setting — игра",
+            "choices": [
+                {
+                    "value": 0,
+                    "label": "Off"
+                },
+                {
+                    "value": 1,
+                    "label": "Top right"
+                },
+                {
+                    "value": 2,
+                    "label": "Bottom right"
+                },
+                {
+                    "value": 3,
+                    "label": "Bottom left"
+                },
+                {
+                    "value": 4,
+                    "label": "Top left"
+                }
+            ]
+        },
+        {
+            "key": "volume",
+            "name": "Volume — громкость",
+            "code": "0x62",
+            "type": "range",
+            "min": 0,
+            "max": 100,
+            "group": "Звук"
+        },
+        {
+            "key": "mute",
+            "name": "Звук",
+            "code": "0x8D",
+            "type": "choice",
+            "group": "Звук",
+            "choices": [
+                {
+                    "value": 2,
+                    "label": "Включён"
+                },
+                {
+                    "value": 1,
+                    "label": "Выключен"
+                }
+            ]
+        }
+    ],
+    "scanCodes": [
+        "0x0B",
+        "0x10",
+        "0x12",
+        "0x14",
+        "0x16",
+        "0x18",
+        "0x1A",
+        "0x1E",
+        "0x30",
+        "0x60",
+        "0x62",
+        "0x68",
+        "0x6C",
+        "0x6E",
+        "0x70",
+        "0x86",
+        "0x8D",
+        "0xA8",
+        "0xAA",
+        "0xB4",
+        "0xB6",
+        "0xCA",
+        "0xCC",
+        "0xD6",
+        "0xDA",
+        "0xDC",
+        "0xE6",
+        "0xE9",
+        "aoc:0x11",
+        "aoc:0x12",
+        "aoc:0x13",
+        "aoc:0x20",
+        "aoc:0x21",
+        "aoc:0x22",
+        "aoc:0x23",
+        "aoc:0x24",
+        "aoc:0x25",
+        "aoc:0x26",
+        "aoc:0x27",
+        "aoc:0x28",
+        "aoc:0x29",
+        "aoc:0x2A",
+        "aoc:0x2B",
+        "aoc:0x2C",
+        "aoc:0x2D",
+        "aoc:0x2E",
+        "aoc:0x2F",
+        "aoc:0x51",
+        "aoc:0x52",
+        "aoc:0x55",
+        "aoc:0x56",
+        "aoc:0x57",
+        "aoc:0x58",
+        "aoc:0x59",
+        "aoc:0x5B"
+    ]
+}
